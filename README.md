@@ -42,3 +42,30 @@ Anita,ExampleTech,https://www.linkedin.com/in/example,Talent Acquisition,Java ba
 This app does not log in to LinkedIn, scrape profiles, send invitations, or automate LinkedIn's interface. It prepares messages and opens profile links so you can review and send invitations manually. Follow LinkedIn's User Agreement and applicable limits.
 
 Keep `.env` private. Never commit API keys or recruiter personal data to a public repository.
+
+
+## 🏗️ Project Architecture
+
+```text
+User
+  |
+  v
+Streamlit Dashboard
+  |
+  v
+Python Application (app.py)
+  |
+  +---- SQLite Database
+  |
+  +---- OpenAI API
+  |
+  +---- CSV Import / Export
+```
+
+## 🔒 Privacy & Security
+
+- API keys are stored in `.env`.
+- Sensitive files are excluded using `.gitignore`.
+- Recruiter data is stored locally in SQLite.
+- No automatic LinkedIn login, scraping, or messaging.
+
